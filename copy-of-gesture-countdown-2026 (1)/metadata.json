@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Gesture Countdown 2026",
+  "description": "A 3D particle system that counts down to 2026, controlled by hand gestures.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
